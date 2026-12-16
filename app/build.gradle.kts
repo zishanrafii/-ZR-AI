@@ -5,33 +5,30 @@ plugins {
 
 android {
     namespace = "com.zishanrafii.zrai"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.zishanrafii.zrai"
-        minSdk = 26
+        minSdk = 33
         targetSdk = 35
-        versionCode = 2
-        versionName = "2.0"
+        versionCode = 3
+        versionName = "3.0"
+        ndk {
+            abiFilters += listOf("arm64-v8a")
+        }
     }
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
-}
 
-kotlin {
-    compilerOptions {
-        jvmTarget.set(
-            org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
-        )
+    kotlin {
+        jvmToolchain(17)
     }
 }
 
 dependencies {
     implementation(project(":lib"))
-    implementation(
-        "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2"
-    )
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
 }
