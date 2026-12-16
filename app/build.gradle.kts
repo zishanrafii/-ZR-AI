@@ -5,11 +5,11 @@ plugins {
 
 android {
     namespace = "com.zishanrafii.zrai"
-    compileSdk = 36
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.zishanrafii.zrai"
-        minSdk = 33
+        minSdk = 26
         targetSdk = 35
         versionCode = 2
         versionName = "2.0"
